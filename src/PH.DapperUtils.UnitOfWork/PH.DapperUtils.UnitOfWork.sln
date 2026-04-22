@@ -1,12 +1,15 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio Version 17
-VisualStudioVersion = 17.4.33213.308
+# Visual Studio Version 18
+VisualStudioVersion = 18.5.11716.220 stable
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "PH.DapperUtils.UnitOfWork", "PH.DapperUtils.UnitOfWork\PH.DapperUtils.UnitOfWork.csproj", "{B7E87CB9-D91E-4A91-B9EA-BDE3BDCCDE39}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{29563874-9435-420D-AC93-088C091645CE}"
 	ProjectSection(SolutionItems) = preProject
+		..\..\AGENTS.md = ..\..\AGENTS.md
+		..\..\CHANGELOG.md = ..\..\CHANGELOG.md
+		..\..\LICENSE = ..\..\LICENSE
 		..\..\README.md = ..\..\README.md
 	EndProjectSection
 EndProject
